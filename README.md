@@ -30,7 +30,23 @@ Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Info
 
 Le fichier `DeusCartae.exe` des Releases est la version que le launcher télécharge. Tu peux aussi le lancer seul, mais tu n'auras pas les mises à jour automatiques : **passe plutôt par le launcher**.
 
-Tes sauvegardes sont conservées d'une version à l'autre.
+## Sauvegardes
+
+Ta partie (cristaux, cartes, decks, niveau…) n'est **pas** dans le dossier du jeu. Une mise à jour ne l'efface donc jamais.
+
+Elle se trouve ici :
+```
+C:\Users\TON_NOM\AppData\Roaming\Godot\app_userdata\card game\anime_chronicles_save.json
+```
+
+Pour ouvrir le dossier rapidement, appuie sur **Windows + R**, colle cette ligne puis fais **Entrée** :
+```
+%APPDATA%\Godot\app_userdata\card game
+```
+
+- **Copie de secours** : copie `anime_chronicles_save.json` ailleurs. Pour la restaurer, remets le fichier à sa place quand le jeu est fermé.
+- **Changer de PC** : copie ce fichier au même endroit sur le nouveau PC.
+- **Repartir de zéro** : utilise « Nouvelle partie » dans les Paramètres du jeu.
 
 ## Configuration
 
