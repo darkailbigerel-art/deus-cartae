@@ -54,4 +54,12 @@ Windows 10 ou 11, 64 bits.
 
 ---
 
-*Projet personnel. Les illustrations ont été créées pour le jeu.*
+## Crédits et utilisation de l'IA
+
+Ce jeu a été réalisé **avec l'aide de l'intelligence artificielle** :
+- **le code** du jeu (Godot / GDScript) a été écrit avec une IA (Claude) ;
+- **les illustrations** (cartes, menus, plateaux, icônes, logo…) ont été générées par IA.
+
+**La conception est la mienne** : l'univers et l'histoire, les races et leurs mécaniques, les règles du jeu, le choix et l'équilibrage des cartes, l'interface et la direction artistique. J'ai imaginé, testé, corrigé et validé chaque élément, et j'ai dirigé la création du début à la fin.
+
+*Deus Cartae est un projet personnel et non commercial.*
