@@ -1,7 +1,13 @@
 {
-	"version": "1.0",
+	"version": "1.1",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.1",
+			"date": "03/12/2026",
+			"title": "Placement, synergies et nouveaux menus",
+			"text": "• Placement des 3 cartes avant le lancer de dé, pose obligatoire et nouvelle règle de défaite.\n• Synergies avec 3 actifs de la même race.\n• 5 nouvelles cartes humaines (Liora, Darren, Kaya, Morgane, Shion).\n• Nouveaux menus illustrés (Combat, Decks, Invocation, Collection, Quêtes, Succès, Paramètres).\n• Musique dans les menus et en combat, avec réglage du volume.\n• Cercle d'invocation selon la rareté, fenêtre mémorisée, titres plus durs.\n• 500 cristaux offerts dans la messagerie !"
+		},
 		{
 			"version": "1.0",
 			"date": "03/12/2026",
