@@ -22,13 +22,13 @@ Tu incarnes un **Invocateur**, un être exceptionnel capable d'utiliser les cart
 
 ## Installation
 
-1. Télécharge **DeusCartaeLauncher.exe** (demande-le à l'auteur).
+1. Télécharge le launcher : **[⬇ DeusCartaeLauncher.exe](https://github.com/darkailbigerel-art/deus-cartae/releases/download/launcher/DeusCartaeLauncher.exe)**
 2. Mets-le dans un dossier normal, par exemple Documents ou le Bureau. Évite « Program Files ».
 3. Lance-le, puis clique sur **INSTALLER**. Le launcher télécharge le jeu et le met à jour tout seul à chaque nouvelle version.
 
 Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Ce message apparaît pour tous les jeux indépendants dont le fichier n'est pas signé.
 
-Tu peux aussi télécharger directement `DeusCartae.exe` dans les **Releases** (à droite de cette page), sans mises à jour automatiques.
+Le fichier `DeusCartae.exe` des Releases est la version que le launcher télécharge. Tu peux aussi le lancer seul, mais tu n'auras pas les mises à jour automatiques : **passe plutôt par le launcher**.
 
 Tes sauvegardes sont conservées d'une version à l'autre.
 
