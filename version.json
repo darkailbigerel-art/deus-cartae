@@ -1,7 +1,13 @@
 {
-	"version": "1.1",
+	"version": "1.2",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.2",
+			"date": "04/12/2026",
+			"title": "Les Aliens arrivent ! 110 nouvelles cartes et SHINY pour tous",
+			"text": "• Nouvelle race : les ALIENS (44 cartes). Parasite : chaque coup pose une larve qui ronge 2,5 % des PV max en fin de manche ; si les larves achèvent une carte, les Aliens se soignent.\n• 66 autres nouvelles cartes (179 au total) : Humains, Artificiels, Démons et Slimes, avec 16 nouvelles UR en tout.\n• Lignées de Slimes : Ninja → Shogun, Mécha → Mécha céleste, Lunaire → Astral.\n• Toutes les cartes peuvent sortir en SHINY (0,5 % par tirage).\n• Rééquilibrage : les malus frappent aussi, soins et bonus plus forts, Absorption Slime à 15 % en synergie, Pacte de sang à +50 %, UR Humaines toutes différentes.\n• Nouveaux decks adverses, dont la Ruche alien.\n• Collection : badge NOUVEAU et compteur SHINY.\n• 500 cristaux offerts dans la messagerie !"
+		},
 		{
 			"version": "1.1",
 			"date": "03/12/2026",
