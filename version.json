@@ -1,12 +1,18 @@
 {
-	"version": "1.2",
+	"version": "1.3",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.3",
+			"date": "04/12/2026",
+			"title": "12 nouvelles compétences et nouvelles règles de combat",
+			"text": "• 12 nouveaux types de compétences (Exécution, Étourdissement, Provocation, Bouclier, Brûlure, Riposte…) : chaque carte a une compétence adaptée à son dessin.\n• Placement de départ sans SSR ni UR, verrou de remplacement de 2 manches.\n• Remplacer ne termine plus le tour (la carte qui entre agit au tour suivant).\n• Celui qui joue en second pioche 1 carte de plus.\n• Pacte de sang : le Démon récupère 10 % des dégâts infligés.\n• Trois niveaux d'adversaires bien distincts (Facile, Normal, Difficile).\n• Mes decks : miniatures des cartes ; fiche : jeton de larve.\n• 100 cristaux offerts dans la messagerie !"
+		},
 		{
 			"version": "1.2",
 			"date": "04/12/2026",
 			"title": "Les Aliens arrivent ! 110 nouvelles cartes et SHINY pour tous",
-			"text": "• Nouvelle race : les ALIENS (44 cartes). Parasite : chaque coup pose une larve qui ronge 2,5 % des PV max en fin de manche ; si les larves achèvent une carte, les Aliens se soignent.\n• 66 autres nouvelles cartes (179 au total) : Humains, Artificiels, Démons et Slimes, avec 16 nouvelles UR en tout.\n• Lignées de Slimes : Ninja → Shogun, Mécha → Mécha céleste, Lunaire → Astral.\n• Toutes les cartes peuvent sortir en SHINY (0,5 % par tirage).\n• Rééquilibrage : les malus frappent aussi, soins et bonus plus forts, Absorption Slime à 15 % en synergie, Pacte de sang à +50 %, UR Humaines toutes différentes.\n• Nouveaux decks adverses, dont la Ruche alien.\n• Collection : badge NOUVEAU et compteur SHINY.\n• 500 cristaux offerts dans la messagerie !"
+			"text": "• Nouvelle race : les ALIENS (44 cartes). Parasite : chaque coup pose une larve qui ronge 2,5 % des PV max en fin de manche ; si les larves achèvent une carte, les Aliens se soignent.\n• 66 autres nouvelles cartes (179 au total) : Humains, Artificiels, Démons et Slimes, avec 16 nouvelles UR en tout.\n• Lignées de Slimes : Ninja → Shogun, Mécha → Mécha céleste, Lunaire → Astral.\n• Toutes les cartes peuvent sortir en SHINY (0,5 % par tirage).\n• Rééquilibrage : les malus frappent aussi, soins et bonus plus forts, Absorption Slime à 15 % en synergie, Pacte de sang à +50 %, UR Humaines toutes différentes.\n• Nouvelle armée adverse : la Ruche alien.\n• Collection : badge NOUVEAU et compteur SHINY.\n• 500 cristaux offerts dans la messagerie !"
 		},
 		{
 			"version": "1.1",
