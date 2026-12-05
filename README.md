@@ -46,7 +46,7 @@ Pour ouvrir le dossier rapidement, appuie sur **Windows + R**, colle cette ligne
 
 - **Copie de secours** : copie `anime_chronicles_save.json` ailleurs. Pour la restaurer, remets le fichier à sa place quand le jeu est fermé.
 - **Changer de PC** : copie ce fichier au même endroit sur le nouveau PC.
-- **Repartir de zéro** : utilise « Nouvelle partie » dans les Paramètres du jeu.
+- **Repartir de zéro** : utilise « Supprimer la sauvegarde» dans les Paramètres du jeu.
 
 ## Configuration
 
