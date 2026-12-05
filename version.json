@@ -1,7 +1,13 @@
 {
-	"version": "1.4",
+	"version": "1.5",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.5",
+			"date": "05/12/2026",
+			"title": "Musiques de l'aventure et IA Difficile plus forte",
+			"text": "• Une musique pour chacun des 5 chapitres du mode Histoire.\n• L'IA ne passe plus son tour en remplaçant sa dernière carte capable d'agir.\n• IA Difficile (mode Combat) plus intelligente : elle choisit mieux ses cibles, prépare ses K.O. et ne perd plus d'action à se défendre.\n• Difficulté des combats d'Histoire rééquilibrée (premiers combats plus simples, Morgrath moins punitif, quelques défis plus durs).\n• Mobile : les textes des menus ne débordent plus."
+		},
 		{
 			"version": "1.4",
 			"date": "05/12/2026",
