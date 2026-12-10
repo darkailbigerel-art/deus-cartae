@@ -1,7 +1,13 @@
 {
-	"version": "1.5",
+	"version": "1.6",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.6",
+			"date": "10/12/2026",
+			"title": "Les Dragons arrivent ! Mode en ligne, énergie et 74 nouvelles cartes",
+			"text": "• NOUVEAU : mode EN LIGNE ! Crée ou rejoins un salon (nom, ID, mot de passe) pour affronter un ami sur le même réseau, PC et Android.\n• NOUVELLE RACE : les DRAGONS (37 cartes) avec la Croissance et l'Héritage.\n• Chapitre 6 de l'Histoire : le sanctuaire des Dragons (nouvelle carte, PNJ, boss Ignivar) et avatars Dragon.\n• 37 renforts : 23 Artificiels, 9 Démons, 5 Humains (253 cartes au total).\n• NOUVEAU : l'énergie ! Chaque compétence coûte 1 à 4 énergie ; aucune compétence en manche 1.\n• Rééquilibrage des races (Front uni, Blindage -25 %, Pacte +40 %) et compétences repensées avec des effets visuels.\n• Nouvelle formule des dégâts ; SSR dès la manche 3, UR dès la manche 4.\n• Défense et Provocation bien visibles ; IA moins acharnée au premier tour.\n• Cartes SHINY animées, filtres de la Collection, nouveaux succès et icônes.\n• 200 cristaux offerts dans la messagerie !"
+		},
 		{
 			"version": "1.5",
 			"date": "05/12/2026",
