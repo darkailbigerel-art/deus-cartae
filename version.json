@@ -1,7 +1,13 @@
 {
-	"version": "1.6",
+	"version": "1.6.1",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.6.1",
+			"date": "10/12/2026",
+			"title": "Correctifs : mode en ligne, tri des decks et nouveaux effets visuels",
+			"text": "• Mode en ligne : la connexion ne tourne plus à l'infini (message clair au bout de 10 s : pare-feu, version) et le salon est mieux détecté.\n• MODIFIER LE DECK directement depuis le mode en ligne.\n• Éditeur de deck : filtre par rareté, NOUVEAU, SHINY et tri.\n• Nouveaux logos sur les cartes : Riposte, Tourelle, Étourdi, Marqué, Brûlure.\n• Nouveaux effets : Météore, Rebond, Explosion de Gelée, Riposte déclenchée, Dernier souffle.\n• La liste des succès ne déborde plus."
+		},
 		{
 			"version": "1.6",
 			"date": "10/12/2026",
