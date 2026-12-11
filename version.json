@@ -1,7 +1,13 @@
 {
-	"version": "1.6.1",
+	"version": "1.6.2",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.6.2",
+			"date": "11/12/2026",
+			"title": "5 nouveaux Aliens, jeton Gelée et règle de remplacement",
+			"text": "• 5 nouveaux Aliens : 3 SSR (Archonte des éclats, Traqueur du Vide, Rôdeur des cuves) et 2 UR (Moissonneur d'os, Ravageur des spores). 258 cartes au total.\n• Une carte qui a déjà joué ce tour-ci ne peut plus être remplacée avant le tour suivant.\n• Slimes : la Gelée collante a son jeton sur les cartes et un effet quand elle est posée."
+		},
 		{
 			"version": "1.6.1",
 			"date": "10/12/2026",
