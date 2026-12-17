@@ -1,7 +1,13 @@
 {
-	"version": "1.6.2",
+	"version": "1.6.3",
 	"download_url": "https://github.com/darkailbigerel-art/deus-cartae/releases/download/v1.0/DeusCartae.exe",
 	"notes": [
+		{
+			"version": "1.6.3",
+			"date": "17/12/2026",
+			"title": "Grand rééquilibrage : raretés, Histoire, Dragons et nouvelles étoiles",
+			"text": "• Raretés : SR à partir de la manche 4, SSR manche 6, UR manche 10 ; toujours 3 C/R dans la main de départ.\n• Soins : tu choisis l'allié à soigner. Provocation moins forte.\n• Dragons : nouvelle mécanique Fureur draconique (sous 50 % des PV : +25 % ATK, compétence plus rapide).\n• Rééquilibrage : robots moins étourdissants, Blindage -20 %, SSR à sacrifice +10 %, 12 cartes faibles renforcées.\n• Histoire : difficulté revue pour toutes les races, étoiles variées, « Comment jouer » séparé du prologue, voyageur / voyageuse.\n• Profil : nouvel onglet PLATEAUX."
+		},
 		{
 			"version": "1.6.2",
 			"date": "11/12/2026",
